@@ -1,16 +1,11 @@
-## Hi there 👋
+Good day!👋 ***I'm Mark M. Trilles.***
 
-<!--
-**MTrilles/MTrilles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+***ABOUT ME***:
+- 💻 BSIT Student at ***Laguna State Polytechnic University***.
+- 🏠 Hometown: ***Sta. Cruz, Laguna.***
+- 💾 Currently learning ***Python***, ***Java***, and ***SQL***.
+- 🎯 Goal: To become a skilled ***Software Engineer***.
+- 💡 Interested in ***Software Development***, ***Data Structures***, and ***Algorithms***.
+- 🚀 Beginner in ***Python***, ***Java***, and ***SQL***.
+- 📫 Email: ***trillesmark11@gmail.com***.
+- 📲 Contact Number: ***0961 990 1950***.
