@@ -9,3 +9,6 @@ Good day!👋 ***I'm Mark M. Trilles.***
 - 🚀 Beginner in ***Python***, ***Java***, and ***SQL***.
 - 📫 Email: ***trillesmark11@gmail.com***.
 - 📲 Contact Number: ***0961 990 1950***.
+__________________________________________________________________________________________
+
+"Coding is fundamental to literacy in the future."
